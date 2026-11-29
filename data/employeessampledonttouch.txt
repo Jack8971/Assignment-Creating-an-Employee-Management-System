@@ -1,0 +1,31 @@
+MANAGER|Priya|Shah|1975-04-12|M001|Dean of Technology|ADMINISTRATION|185000.0
+MANAGER|David|Thompson|1972-09-28|M002|IT Director|IT|172500.0
+MANAGER|Sarah|MacKenzie|1978-01-15|M003|Payroll Manager|PAYROLL|145000.0
+MANAGER|James|Beaulieu|1980-06-04|M004|Student Services Manager|STAFF|138000.0
+PAYROLL|Alex|Nguyen|1990-02-03|P001|Senior Payroll Analyst|PAYROLL|78000.0
+PAYROLL|Fatima|Al-Rashid|1986-11-22|P002|Benefits Administrator|PAYROLL|72500.0
+PAYROLL|Marcus|Johansson|1992-07-17|P003|Payroll Coordinator|PAYROLL|64000.0
+PAYROLL|Grace|Oduya|1988-03-30|P004|Compensation Analyst|PAYROLL|81500.0
+IT|Jordan|Lee|1988-07-21|IT001|Senior Systems Administrator|IT|98000.0|Network Infrastructure
+IT|Amara|Okonkwo|1991-12-05|IT002|Cloud Engineer|IT|105000.0|AWS and Azure
+IT|Ben|Kowalski|1985-04-18|IT003|Database Administrator|IT|96500.0|PostgreSQL and Oracle
+IT|Kavya|Reddy|1994-08-09|IT004|DevOps Engineer|IT|92000.0|Kubernetes and CI/CD
+IT|Tyler|Macdonald|1996-02-14|IT005|Help Desk Technician|IT|58000.0|Tier 2 Support
+IT|Zhang|Wei|1983-10-26|IT006|Security Analyst|IT|103000.0|Threat Detection
+ADMIN|Sam|Okafor|1992-11-30|A001|Administrative Assistant|ADMINISTRATION|58000.0|Main Campus Room 142
+ADMIN|Linda|Park|1974-05-16|A002|Executive Assistant to Dean|ADMINISTRATION|71500.0|Heritage Hall 310
+ADMIN|Robert|Fitzgerald|1981-09-03|A003|Records Coordinator|ADMINISTRATION|62000.0|Stan Grad Centre 205
+ADMIN|Yuki|Tanaka|1989-01-24|A004|Scheduling Officer|ADMINISTRATION|65500.0|MC 225
+FT|Hannah|Williams|1987-06-11|S001|Student Advisor|STAFF|68000.0
+FT|Dmitri|Volkov|1990-12-19|S002|Library Services Lead|STAFF|61000.0
+PT|Riley|Chen|2001-09-01|S101|Student Help|STAFF|18.5|40.0
+PT|Noah|Peters|2003-04-22|S102|Peer Tutor|STAFF|22.0|20.0
+PT|Jada|Brown|2002-08-13|S103|Recreation Attendant|STAFF|17.25|28.0
+FT_INSTR|Mina|Patel|1983-01-15|I001|Instructor|IT|92000.0|CMPP-3020
+FT_INSTR|Omar|Ibrahim|1979-11-07|I002|Senior Instructor|IT|104500.0|DBAS-1030
+FT_INSTR|Rebecca|Lindqvist|1986-04-29|I003|Instructor|IT|88500.0|NETW-2000
+FT_INSTR|Carlos|Mendes|1981-08-02|I004|Program Coordinator|IT|112000.0|SECU-2001
+FT_INSTR|Aisha|Rahman|1988-05-25|I005|Instructor|IT|87000.0|CMPP-1012
+PT_INSTR|Chris|Abebe|1979-06-06|I101|Sessional Instructor|IT|65.0|30.0|CMPP-1012
+PT_INSTR|Elena|Rossi|1984-10-14|I102|Industry Sessional|IT|78.5|15.0|CPNT-1210
+PT_INSTR|Trevor|Bouchard|1976-02-28|I103|Guest Lecturer|IT|85.0|12.0|SECU-2001

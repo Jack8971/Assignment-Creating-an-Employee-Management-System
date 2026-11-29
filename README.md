@@ -22,37 +22,41 @@ ems_submission/
 ├── report/
 │   └── CMPP-3020-Report.docx              
 ├── data/
-│   └── employees.sample.txt               # Example persisted data
+│   └── employees.sample.txt               # AI was used to provide data
+|
+├── docs/
+│   └── image.png                          # Png of UML diagram
+|
 ├── java/
 │   └── src/
 │       └── ca/sait/ems/
-│           ├── Main.java                  # Driver
+│           ├── Main.java                  
 │           ├── model/
-│           │   ├── Employee.java          # Abstract base class
-│           │   ├── FullTimeEmployee.java  # Salary + overloaded getPaid()
-│           │   ├── PartTimeEmployee.java  # Hourly
-│           │   ├── Instructable.java      # Role interface
+│           │   ├── Employee.java          
+│           │   ├── FullTimeEmployee.java  
+│           │   ├── PartTimeEmployee.java  
+│           │   ├── Instructable.java      
 │           │   ├── FullTimeInstructor.java
 │           │   ├── PartTimeInstructor.java
-│           │   ├── PayrollEmployee.java   # Dept fixed to PAYROLL
-│           │   ├── ITEmployee.java        # Dept fixed to IT
+│           │   ├── PayrollEmployee.java   
+│           │   ├── ITEmployee.java        
 │           │   ├── AdministrationEmployee.java
-│           │   ├── Manager.java           # Holds direct reports
-│           │   └── Department.java        # Enum
+│           │   ├── Manager.java           
+│           │   └── Department.java        
 │           ├── exceptions/
 │           │   ├── InvalidDataException.java
 │           │   └── InvalidSalaryException.java
 │           └── io/
-│               └── EmployeeFileService.java  # File I/O + Runnable tasks
+│               └── EmployeeFileService.java  
 └── csharp/
     └── EmployeeManagementSystem/
         ├── EmployeeManagementSystem.csproj
-        ├── Program.cs                     # Driver
+        ├── Program.cs                     
         ├── Model/
-        │   ├── Employee.cs                # Abstract base class
+        │   ├── Employee.cs               
         │   ├── FullTimeEmployee.cs
         │   ├── PartTimeEmployee.cs
-        │   ├── IInstructable.cs           # Role interface
+        │   ├── IInstructable.cs           
         │   ├── FullTimeInstructor.cs
         │   ├── PartTimeInstructor.cs
         │   ├── PayrollEmployee.cs
