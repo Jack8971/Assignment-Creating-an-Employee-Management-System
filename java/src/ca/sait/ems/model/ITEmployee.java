@@ -6,7 +6,7 @@ import java.time.LocalDate;
 
 public class ITEmployee extends FullTimeEmployee {
 
-    private String specialization; 
+    private String specialization; // e.g. "Network", "Help Desk"
 
     public ITEmployee(String firstName, String lastName, LocalDate dob,
                       String id, String position, double annualSalary,

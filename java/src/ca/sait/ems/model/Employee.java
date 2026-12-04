@@ -36,7 +36,7 @@ public abstract class Employee {
         setDepartment(department);
     }
 
-    // Getters and setters 
+    // ---------- Getters and setters (encapsulation) ----------
 
     public String getFirstName() { return firstName; }
     public void setFirstName(String firstName) throws InvalidDataException {
@@ -87,7 +87,7 @@ public abstract class Employee {
     public Manager getManager() { return manager; }
     public void setManager(Manager manager) { this.manager = manager; }
 
-    // Abstract methods (abstraction + dynamic binding)
+    // ---------- Abstract methods (abstraction + dynamic binding) ----------
 
     /** Each subclass defines its own pay formula. */
     public abstract double calculatePay();
@@ -95,7 +95,8 @@ public abstract class Employee {
     /** Each subclass defines how it reports in. Dynamic dispatch picks the right one. */
     public abstract String reportToManager();
 
-    // Polymorphism: toString is overridden where useful
+    // ---------- Polymorphism: toString is overridden where useful ----------
+
     @Override
     public String toString() {
         return String.format("%s %s [%s] - %s, %s",

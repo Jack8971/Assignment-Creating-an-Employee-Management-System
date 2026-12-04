@@ -1,6 +1,6 @@
 package ca.sait.ems.model;
 
-/** Four departments at SAIT tracked by this mock prototype. */
+/** The four departments at SAIT tracked by this prototype. */
 public enum Department {
     PAYROLL,
     STAFF,

@@ -5,10 +5,10 @@ import ca.sait.ems.exceptions.InvalidSalaryException;
 import java.time.LocalDate;
 
 /**
- * Full-time salaried employee
+ * Full-time salaried employee. Demonstrates:
  *  - INHERITANCE (extends Employee)
- *  - STATIC BINDING - overloaded getPaid() methods
- *  - DYNAMIC BINDING - the overridden reportToManager() / calculatePay()
+ *  - STATIC BINDING via overloaded getPaid() methods
+ *  - DYNAMIC BINDING via the overridden reportToManager() / calculatePay()
  */
 public class FullTimeEmployee extends Employee {
 
@@ -36,7 +36,7 @@ public class FullTimeEmployee extends Employee {
 
     @Override
     public double calculatePay() {
-        // Dynamic dispatch target
+        // Dynamic dispatch target.
         return annualSalary / PAY_PERIODS_PER_YEAR;
     }
 
@@ -46,7 +46,7 @@ public class FullTimeEmployee extends Employee {
                 + (getManager() == null ? "CEO" : getManager().getFirstName());
     }
 
-    // STATIC BINDING: three overloads of getPaid()
+    // ---- STATIC BINDING: three overloads of getPaid() ----
     // The compiler picks which overload to call based on the argument types
     // at the call site. This is compile-time (static) binding.
 

@@ -9,7 +9,7 @@ import java.util.List;
 
 /**
  * Manager is itself an employee (so inheritance) and is also the other end of
- * the manager association (so composition over a list of direct reports)
+ * the manager association (so composition over a list of direct reports).
  */
 public class Manager extends FullTimeEmployee {
 
@@ -25,7 +25,7 @@ public class Manager extends FullTimeEmployee {
     public void addReport(Employee e) {
         if (e == null || e == this) return;
         directReports.add(e);
-        e.setManager(this); // keeps both ends of the association in sync
+        e.setManager(this); // keep both ends of the association in sync
     }
 
     public void removeReport(Employee e) {
