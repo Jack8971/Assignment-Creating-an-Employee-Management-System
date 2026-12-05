@@ -25,9 +25,9 @@ public class FullTimeEmployee extends Employee {
 
     public double getAnnualSalary() { return annualSalary; }
     public void setAnnualSalary(double salary) throws InvalidSalaryException {
-        if (salary < 0) {
-            throw new InvalidSalaryException("Annual salary cannot be negative: " + salary);
-        }
+        if (!Double.isFinite(salary) || salary < 0) {
+            throw new InvalidSalaryException("Annual salary must be a valid non-negative number: " + salary);
+}
         if (salary > 1_000_000) {
             throw new InvalidSalaryException("Annual salary seems unrealistic: " + salary);
         }

@@ -119,6 +119,37 @@ public class Main {
         tryInvalid("hourly below min wage",
                 () -> new PartTimeEmployee("Jane", "Doe", LocalDate.of(2000, 1, 1),
                         "X004", "Test", Department.STAFF, 5.00, 20));
+        
+       
+
+        tryInvalid("invalid salary NaN",
+                () -> new FullTimeEmployee("Jane", "Doe",LocalDate.of(1990, 1, 1),
+                        "X005", "Test",Department.STAFF, Double.NaN));
+
+        tryInvalid("infinite hourly rate",
+                () -> new PartTimeEmployee("Jane", "Doe",LocalDate.of(2000, 1, 1),
+                        "X006", "Test",Department.STAFF,Double.POSITIVE_INFINITY, 20));
+
+        tryInvalid("negative working hours",
+                () -> new PartTimeEmployee("Jane", "Doe",LocalDate.of(2000, 1, 1),
+                        "X007", "Test",
+                        Department.STAFF, 20, -5));
+
+        tryInvalid("excessive working hours",
+                () -> new PartTimeEmployee("Jane", "Doe",LocalDate.of(2000, 1, 1),
+                        "X008", "Test",Department.STAFF, 20, 100));
+
+        tryInvalid("part-time payroll employee",
+                () -> new PartTimeEmployee("Jane", "Doe",LocalDate.of(2000, 1, 1),
+                        "X009", "Payroll Assistant",Department.PAYROLL, 25, 20));
+
+        tryInvalid("blank employee ID",
+                () -> new FullTimeEmployee("Jane", "Doe",LocalDate.of(1990, 1, 1),
+                        "", "Test",Department.STAFF, 50_000));
+
+        tryInvalid("invalid department",
+                () -> new FullTimeEmployee("Jane", "Doe",LocalDate.of(1990, 1, 1),
+                        "X011", "Test", null, 50_000));
 
         // ----- File persistence + multithreading -----
         System.out.println("\n-- File persistence on separate threads --");
