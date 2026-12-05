@@ -21,18 +21,30 @@ public class PartTimeEmployee extends Employee {
 
     public double getHourlyRate() { return hourlyRate; }
     public void setHourlyRate(double rate) throws InvalidSalaryException {
-        if (rate < 15.00) { // 2026 Alberta minimum wage floor used for the demo
-            throw new InvalidSalaryException("Hourly rate below minimum wage: " + rate);
+        if (!Double.isFinite(rate) || rate < 15.00)  { // 2026 Alberta minimum wage floor used for the demo
+            throw new InvalidSalaryException("Invalid hourly rate: " + rate);
         }
         this.hourlyRate = rate;
     }
 
     public double getHoursWorked() { return hoursWorked; }
     public void setHoursWorked(double hours) throws InvalidDataException {
-        if (hours < 0 || hours > 80) {
+        if (!Double.isFinite(hours) || hours < 0 || hours > 80) {
             throw new InvalidDataException("Hours per period must be between 0 and 80.");
         }
         this.hoursWorked = hours;
+    }
+    // Payroll employees must be full-time.
+    @Override
+    public void setDepartment(Department department)
+            throws InvalidDataException {
+
+        if (department == Department.PAYROLL) {
+            throw new InvalidDataException(
+                "Payroll employees must be full-time.");
+        }
+
+        super.setDepartment(department);
     }
 
     @Override
