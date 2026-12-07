@@ -33,26 +33,26 @@ public static class Program
       PartTimeEmployee ptStaff = new PartTimeEmployee(firstName: "Ridley", lastName: "Chen", dob: new
       DateOnly(2001, 9, 1), id: "S001", position: "Student Help", Department.Staff, hourlyRate: 18.50, hoursWorked: 40);
 
-      // FullTimeInstructor ftInstructor = new FullTimeInstructor(firstName: "Mina", lastName: "Patel", dob: new
-      // DateOnly(1983, 1, 15), id: "IOO1", position: "Instructor", Department.IT, annualSalary: 92_000, courseCode: "CMPP-3020");
+      FullTimeInstructor ftInstructor = new FullTimeInstructor(firstName: "Mina", lastName: "Patel", dob: new
+      DateOnly(1983, 1, 15), id: "I001", position: "Instructor", Department.IT, annualSalary: 92_000, courseCode: "CMPP-3020");
 
-      // PartTimeInstructor ptInstructor = new PartTimeInstructor(firstName: "Chris", lastName: "Abebe", dob: new
-      // DateOnly(1979, 6, 6), id: "I002", position: "Sessional", Department.IT, hourlyRate: 65.00, hoursWorked: 30, courseCode: "CMPP-1012");
+      PartTimeInstructor ptInstructor = new PartTimeInstructor(firstName: "Chris", lastName: "Abebe", dob: new
+      DateOnly(1979, 6, 6), id: "I002", position: "Sessional", Department.IT, hourlyRate: 65.00, hoursWorked: 30, courseCode: "CMPP-1012");
 
       dean.AddReport(payroll);
       dean.AddReport(itStaff);
       dean.AddReport(adminStaff);
       dean.AddReport(ptStaff);
-      // dean.AddReport(ftInstructor);
-      // dean.AddReport(ptInstructor);
+      dean.AddReport(ftInstructor);
+      dean.AddReport(ptInstructor);
 
       staff.Add(dean);
       staff.Add(payroll);
       staff.Add(itStaff);
       staff.Add(adminStaff);
       staff.Add(ptStaff);
-      // staff.Add(ftInstructor);
-      // staff.Add(ptInstructor);
+      staff.Add(ftInstructor);
+      staff.Add(ptInstructor);
 
       //Dynamic binding
 
@@ -64,10 +64,10 @@ public static class Program
 
       //Static Binding
       Console.WriteLine("\n-- Static binding: FullTimeEmployee.getpaid overloads --");
-      // FullTimeEmployee fte = ftInstructor;
-      // Console.WriteLine($"  base pay                      = ${fte.GetPaid():F2}");
-      // Console.WriteLine($"  pay + $500 bonus              = ${fte.GetPaid(500):F2}");
-      // Console.WriteLine($"  pay + bonus + 1 extra period  = ${fte.GetPaid(500, 1):F2}");
+      FullTimeEmployee fte = ftInstructor;
+      Console.WriteLine($"  base pay                      = ${fte.GetPaid():F2}");
+      Console.WriteLine($"  pay + $500 bonus              = ${fte.GetPaid(500):F2}");
+      Console.WriteLine($"  pay + bonus + 1 extra period  = ${fte.GetPaid(500, 1):F2}");
 
       //Polymorphism
       Console.WriteLine("\n-- Polymorphism: calculatePay() per employee --");

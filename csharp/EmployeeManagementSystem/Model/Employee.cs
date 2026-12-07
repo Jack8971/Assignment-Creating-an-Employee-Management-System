@@ -1,4 +1,5 @@
 using EmployeeManagementSystem.Exceptions;
+using InvalidDataException = EmployeeManagementSystem.Exceptions.InvalidDataException;
 
 namespace EmployeeManagementSystem.Model;
 

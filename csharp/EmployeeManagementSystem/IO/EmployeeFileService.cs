@@ -124,6 +124,15 @@ public class EmployeeFileService
 
     switch (type)
     {
+      case "FT_INSTR":
+        return new FullTimeInstructor(
+            first, last, dob, id, pos, dept,
+            double.Parse(p[7]), p[8]);
+      case "PT_INSTR":
+        return new PartTimeInstructor(
+            first, last, dob, id, pos, dept,
+            double.Parse(p[7]),
+            double.Parse(p[8]), p[9]);
       case "PAYROLL":
         return new PayrollEmployee(
               first, last, dob, id, pos,
