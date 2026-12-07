@@ -1,7 +1,7 @@
 MANAGER|Priya|Shah|1975-04-12|M001|Dean|Administration|185000
 PAYROLL|Alex|Nguyen|1990-02-03|P001|Payroll Analyst|Payroll|72000
-IT|Jordan|Lee|1988-07-21|IT001|System Administrator|IT|95000|Network
+IT|Jordan|Lee|1988-07-21|IT001|Systems Administrator|IT|95000|Network
 ADMIN|Sam|Okafor|1992-11-30|A001|Administrative Assistant|Administration|58000|Main Campus
-PT|Ridley|Chen|2001-09-01|S001|Student Help|Staff|18.5|40
+PT|Riley|Chen|2001-09-01|S001|Student Help|Staff|18.5|40
 FT_INSTR|Mina|Patel|1983-01-15|I001|Instructor|IT|92000|CMPP-3020
 PT_INSTR|Chris|Abebe|1979-06-06|I002|Sessional|IT|65|30|CMPP-1012
