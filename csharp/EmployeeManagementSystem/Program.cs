@@ -10,7 +10,7 @@ public static class Program
 {
   public static void Main(string[] args)
   {
-    Console.WriteLine("==== SAIT Employment System ===\n");
+    Console.WriteLine("==== SAIT Employee Management System ====\n");
 
     List<Employee> staff = new List<Employee>();
 
@@ -24,13 +24,13 @@ public static class Program
       DateOnly(1990, 2, 3), id: "P001", position: "Payroll Analyst", annualSalary: 72_000);
 
       ITEmployee itStaff = new ITEmployee(firstName: "Jordan", lastName: "Lee", dob: new
-      DateOnly(1988, 7, 21), id: "IT001", position: "System Administrator", annualSalary: 95_000, specialization: "Network");
+      DateOnly(1988, 7, 21), id: "IT001", position: "Systems Administrator", annualSalary: 95_000, specialization: "Network");
 
       AdministrationEmployee adminStaff = new AdministrationEmployee(firstName: "Sam", lastName: "Okafor", dob: new
       DateOnly(1992, 11, 30), id: "A001", position: "Administrative Assistant",
       annualSalary: 58_000, officeLocation: "Main Campus");
 
-      PartTimeEmployee ptStaff = new PartTimeEmployee(firstName: "Ridley", lastName: "Chen", dob: new
+      PartTimeEmployee ptStaff = new PartTimeEmployee(firstName: "Riley", lastName: "Chen", dob: new
       DateOnly(2001, 9, 1), id: "S001", position: "Student Help", Department.Staff, hourlyRate: 18.50, hoursWorked: 40);
 
       FullTimeInstructor ftInstructor = new FullTimeInstructor(firstName: "Mina", lastName: "Patel", dob: new
@@ -63,7 +63,7 @@ public static class Program
       }
 
       //Static Binding
-      Console.WriteLine("\n-- Static binding: FullTimeEmployee.getpaid overloads --");
+      Console.WriteLine("\n-- Static binding: FullTimeEmployee.getPaid overloads --");
       FullTimeEmployee fte = ftInstructor;
       Console.WriteLine($"  base pay                      = ${fte.GetPaid():F2}");
       Console.WriteLine($"  pay + $500 bonus              = ${fte.GetPaid(500):F2}");
@@ -77,12 +77,12 @@ public static class Program
       }
 
       //Interface polymorphism
-      Console.WriteLine("\n Instructable interface: course assignments --");
+      Console.WriteLine("\n-- Instructable interface: course assignments --");
       foreach (Employee e in staff)
       {
         if (e is IInstructable teacher)
         {
-          Console.WriteLine($"   {e.FirstName}  teaches {teacher.CourseCode}");
+          Console.WriteLine($"  {e.FirstName} teaches {teacher.CourseCode}");
         }
       }
     }
@@ -125,7 +125,7 @@ public static class Program
     reader.Start();
     reader.Join();
 
-    Console.WriteLine("\nDone");
+    Console.WriteLine("\nDone.");
   }
 
   private delegate void ThrowingAction();

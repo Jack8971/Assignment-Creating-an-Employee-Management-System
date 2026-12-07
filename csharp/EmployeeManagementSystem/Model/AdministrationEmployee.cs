@@ -22,5 +22,5 @@ public class AdministrationEmployee : FullTimeEmployee
   }
 
   public override string ReportToManager() =>
-    $"Admin  {FirstName}  at  {OfficeLocation} reports daily to {(Manager == null ? "Dean" : Manager.FirstName)}";
+    $"Admin {FirstName} at {OfficeLocation} reports daily to {(Manager == null ? "Dean" : Manager.FirstName)}";
 }
