@@ -1,4 +1,5 @@
 using EmployeeManagementSystem.Exceptions;
+using InvalidDataException = EmployeeManagementSystem.Exceptions.InvalidDataException;
 
 namespace EmployeeManagementSystem.Model;
 
@@ -22,7 +23,7 @@ public abstract class Employee
         if (string.IsNullOrWhiteSpace(employeeId))
             throw new InvalidDataException("Employee ID cannot be blank.");
         EmployeeId = employeeId;
-        FirstName = firstName;        // run validation through the properties
+        FirstName = firstName;
         LastName = lastName;
         DateOfBirth = dob;
         CurrentPosition = currentPosition;
@@ -81,12 +82,17 @@ public abstract class Employee
     public Department Department
     {
         get => _department;
-        set { _department = value; }
+        set
+        {
+            if (!Enum.IsDefined(typeof(Department), value))
+                throw new InvalidDataException($"Invalid department value: {value}");
+            _department = value;
+        }
     }
 
     public Manager? Manager { get; set; }
 
-    // Abstract operations — each subclass must provide its own.
+    // Abstract operations — each subclass must provide its own
     public abstract double CalculatePay();
     public abstract string ReportToManager();
 
